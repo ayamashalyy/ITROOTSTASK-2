@@ -1,0 +1,16 @@
+/* 
+  Localizable.strings
+  ITROOTSTASK
+
+  Created by Alaa Muhamed on 27/01/2026.
+  
+*/
+
+"SIGN In To ITROOTS" = "تسجيل الدخول";
+"Phone Number" = "رقم الهاتف";
+"Enter Phone Number" = "ادخل رقم الهاتف";
+"Password" = "كلمة المرور";
+"Enter Password" = "ادخل كلمة المرور";
+"Sign In" = "تسجيل دخول";
+"Don't have an account?" = "ليس لديك حساب؟";
+"Sign Up" = "إنشاء حساب";
